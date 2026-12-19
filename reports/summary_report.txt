@@ -1,0 +1,13 @@
+AI-NIDS DETECTION REPORT
+================================
+Generated: 13 Dec 2026, 16:48
+Source file: dashboard_test.csv
+Model: Random Forest
+Total flows: 5000
+Normal traffic: 3373
+Detected attacks: 1627
+Attack rate: 32.54%
+High severity: 1622
+Medium severity: 5
+Low severity: 0
+================================

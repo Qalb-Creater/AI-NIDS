@@ -1,0 +1,32 @@
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# Agent environment files
+.agents/
+
+# Large datasets (keep locally)
+dataset/raw/
+dataset/processed/
+
+# Live network captures and test traffic
+captures/
+
+# Temporary files
+*.log
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
